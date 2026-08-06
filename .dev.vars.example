@@ -1,0 +1,19 @@
+# Copy this file to .dev.vars for local development (`wrangler pages dev .`
+# reads it automatically). .dev.vars is gitignored — never commit real
+# secrets.
+
+# Square Developer Dashboard > Sandbox > Sandbox Access Token
+SQUARE_ACCESS_TOKEN=REPLACE_WITH_SANDBOX_ACCESS_TOKEN
+
+# Optional local overrides of wrangler.toml [vars] — usually not needed
+# locally since wrangler.toml already defaults SQUARE_ENVIRONMENT to sandbox.
+# SQUARE_ENVIRONMENT=sandbox
+# SQUARE_LOCATION_ID=REPLACE_WITH_SQUARE_SANDBOX_LOCATION_ID
+# SQUARE_APPLICATION_ID=REPLACE_WITH_SQUARE_SANDBOX_APPLICATION_ID
+
+# Resend Dashboard > API Keys
+RESEND_API_KEY=REPLACE_WITH_RESEND_API_KEY
+
+# Must be on a domain verified in Resend once you go live; the default
+# onboarding@resend.dev sender works for local testing only.
+# EMAIL_FROM=The Broken Comb <onboarding@resend.dev>
