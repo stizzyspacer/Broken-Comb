@@ -1,0 +1,13 @@
+{
+  "name": "broken-comb-booking",
+  "private": true,
+  "version": "0.1.0",
+  "description": "The Broken Comb Barber Shop — site + booking/payment widget on Cloudflare Pages Functions",
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy ."
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

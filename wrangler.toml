@@ -1,0 +1,18 @@
+name = "broken-comb-booking"
+compatibility_date = "2024-10-17"
+pages_build_output_dir = "."
+
+# Non-secret configuration. Safe to commit — real credentials never go here.
+# Override these in the Cloudflare Pages dashboard (Settings > Environment
+# variables) for your deployed Production/Preview environments; locally,
+# `wrangler pages dev` also reads .dev.vars (see .dev.vars.example) which
+# takes precedence over the values below.
+[vars]
+SQUARE_ENVIRONMENT = "sandbox"
+SQUARE_LOCATION_ID = "REPLACE_WITH_SQUARE_SANDBOX_LOCATION_ID"
+SQUARE_APPLICATION_ID = "REPLACE_WITH_SQUARE_SANDBOX_APPLICATION_ID"
+EMAIL_FROM = "The Broken Comb <onboarding@resend.dev>"
+
+# Secrets (SQUARE_ACCESS_TOKEN, RESEND_API_KEY) are never set here.
+# Locally: put them in .dev.vars (copy .dev.vars.example, gitignored).
+# Deployed: `wrangler pages secret put SQUARE_ACCESS_TOKEN` etc.
